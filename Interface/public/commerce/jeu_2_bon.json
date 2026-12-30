@@ -1,0 +1,632 @@
+{
+  "fichier": "jeu_2_bon.xlsx",
+  "rejet": false,
+  "motifs": [],
+  "dq": 99.1,
+  "lignes": 106,
+  "lignes_valides": 105,
+  "exclusions": [
+    {
+      "ligne": 12,
+      "motif": "Doublon exact ignoré et journalisé (R-ENT-3)"
+    },
+    {
+      "ligne": 12,
+      "motif": "Doublon exact (R-ENT-3)"
+    }
+  ],
+  "signaux": [
+    {
+      "regle": "SR001",
+      "perimetre": "SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050",
+        "JV1-0051",
+        "JV1-0052",
+        "JV1-0053",
+        "JV1-0054",
+        "JV1-0055",
+        "JV1-0056"
+      ],
+      "nb_lignes": 12,
+      "potentiel": 816.0,
+      "confiance": 70,
+      "analyse": "OK",
+      "detail": "Dispersion : min 88.00 / médiane 100.00 / max 118.00 (CV 30 %)"
+    },
+    {
+      "regle": "SR001",
+      "perimetre": "SKU A-1004",
+      "lignes": [
+        "JV1-0073",
+        "JV1-0074",
+        "JV1-0075",
+        "JV1-0076",
+        "JV1-0077",
+        "JV1-0078",
+        "JV1-0079",
+        "JV1-0080",
+        "JV1-0081",
+        "JV1-0082"
+      ],
+      "nb_lignes": 10,
+      "potentiel": 2152.8,
+      "confiance": 70,
+      "analyse": "OK",
+      "detail": "Dispersion : min 192.40 / médiane 239.20 / max 247.00 (CV 23 %)"
+    },
+    {
+      "regle": "SR002",
+      "perimetre": "SKU A-1003 (segment Distribution)",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050",
+        "JV1-0051",
+        "JV1-0052",
+        "JV1-0053",
+        "JV1-0054",
+        "JV1-0055",
+        "JV1-0056"
+      ],
+      "nb_lignes": 12,
+      "potentiel": 2040.0,
+      "confiance": 55,
+      "analyse": "OK",
+      "detail": "Prix moyen Grand compte = 118.00 vs Distribution = 88.00 (écart 34 %)"
+    },
+    {
+      "regle": "SR002",
+      "perimetre": "SKU A-1004 (segment Distribution)",
+      "lignes": [
+        "JV1-0073",
+        "JV1-0074",
+        "JV1-0075",
+        "JV1-0076",
+        "JV1-0077",
+        "JV1-0078",
+        "JV1-0079",
+        "JV1-0080",
+        "JV1-0081",
+        "JV1-0082"
+      ],
+      "nb_lignes": 10,
+      "potentiel": 2332.2,
+      "confiance": 55,
+      "analyse": "OK",
+      "detail": "Prix moyen PME = 243.10 vs Distribution = 192.40 (écart 26 %)"
+    },
+    {
+      "regle": "SR003",
+      "perimetre": "Client CLI-005 / SKU A-1004",
+      "lignes": [
+        "JV1-0073",
+        "JV1-0074",
+        "JV1-0075",
+        "JV1-0076",
+        "JV1-0077",
+        "JV1-0078",
+        "JV1-0079",
+        "JV1-0080",
+        "JV1-0081",
+        "JV1-0082"
+      ],
+      "nb_lignes": 10,
+      "potentiel": 2152.8,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "Remise médiane 26 % vs médiane SKU 8 % (+18 pts)"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-002 / SKU A-1003",
+      "lignes": [
+        "JV1-0033",
+        "JV1-0034",
+        "JV1-0035",
+        "JV1-0036",
+        "JV1-0037",
+        "JV1-0038"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 480.0,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "6 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-004 / SKU A-1003",
+      "lignes": [
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 680.13,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "6 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-003 / SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050",
+        "JV1-0051",
+        "JV1-0052",
+        "JV1-0053",
+        "JV1-0054",
+        "JV1-0055",
+        "JV1-0056"
+      ],
+      "nb_lignes": 12,
+      "potentiel": 2176.27,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "12 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-005 / SKU A-1004",
+      "lignes": [
+        "JV1-0073",
+        "JV1-0074",
+        "JV1-0075",
+        "JV1-0076",
+        "JV1-0077",
+        "JV1-0078",
+        "JV1-0079",
+        "JV1-0080",
+        "JV1-0081",
+        "JV1-0082"
+      ],
+      "nb_lignes": 10,
+      "potentiel": 1913.6,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "10 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-008 / SKU A-1006",
+      "lignes": [
+        "JV1-0099",
+        "JV1-0100",
+        "JV1-0101",
+        "JV1-0102",
+        "JV1-0103"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 478.75,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "5 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR007",
+      "perimetre": "33 lignes sans grille contractuelle",
+      "lignes": [
+        "JV1-0009",
+        "JV1-0010",
+        "JV1-0011",
+        "JV1-0012",
+        "JV1-0013",
+        "JV1-0014",
+        "JV1-0015",
+        "JV1-0016",
+        "JV1-0017",
+        "JV1-0018",
+        "JV1-0019",
+        "JV1-0020",
+        "JV1-0027",
+        "JV1-0028",
+        "JV1-0029",
+        "JV1-0032",
+        "JV1-0033",
+        "JV1-0034",
+        "JV1-0035",
+        "JV1-0036",
+        "JV1-0037",
+        "JV1-0038",
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044",
+        "JV1-0099",
+        "JV1-0100",
+        "JV1-0101",
+        "JV1-0102",
+        "JV1-0103"
+      ],
+      "nb_lignes": 33,
+      "potentiel": 1827.58,
+      "confiance": 45,
+      "analyse": "OK",
+      "detail": "Remises sans contrat/grille : à régulariser (jamais de piste inventée)"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-002 / SKU A-1003",
+      "lignes": [
+        "JV1-0033",
+        "JV1-0034",
+        "JV1-0035",
+        "JV1-0036",
+        "JV1-0037",
+        "JV1-0038"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 480.0,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 6 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-004 / SKU A-1003",
+      "lignes": [
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 680.13,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 6 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-003 / SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050",
+        "JV1-0051",
+        "JV1-0052",
+        "JV1-0053",
+        "JV1-0054",
+        "JV1-0055",
+        "JV1-0056"
+      ],
+      "nb_lignes": 12,
+      "potentiel": 2176.27,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 12 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-005 / SKU A-1004",
+      "lignes": [
+        "JV1-0073",
+        "JV1-0074",
+        "JV1-0075",
+        "JV1-0076",
+        "JV1-0077",
+        "JV1-0078",
+        "JV1-0079",
+        "JV1-0080",
+        "JV1-0081",
+        "JV1-0082"
+      ],
+      "nb_lignes": 10,
+      "potentiel": 1913.6,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 10 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-008 / SKU A-1006",
+      "lignes": [
+        "JV1-0099",
+        "JV1-0100",
+        "JV1-0101",
+        "JV1-0102",
+        "JV1-0103"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 478.75,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 5 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR010",
+      "perimetre": "Client CLI-008 / SKU A-1006",
+      "lignes": [
+        "JV1-0099",
+        "JV1-0100",
+        "JV1-0101",
+        "JV1-0102",
+        "JV1-0103"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 94.8,
+      "confiance": 90,
+      "analyse": "OK",
+      "detail": "5 lignes sous le coût d'achat"
+    },
+    {
+      "regle": "SR011",
+      "perimetre": "SKU A-1005",
+      "lignes": [
+        "JV1-0091",
+        "JV1-0092",
+        "JV1-0093",
+        "JV1-0094",
+        "JV1-0095",
+        "JV1-0096",
+        "JV1-0097",
+        "JV1-0098"
+      ],
+      "nb_lignes": 8,
+      "potentiel": 112.74,
+      "confiance": 82,
+      "analyse": "OK",
+      "detail": "ΔCoût +8.1 % (fenêtres 6+6 m) vs ΔPV +1.0 % : écart 7.1 pts"
+    },
+    {
+      "regle": "SR012",
+      "perimetre": "SKU A-1003",
+      "lignes": [
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044",
+        "JV1-0045"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 82.5,
+      "confiance": 65,
+      "analyse": "OK",
+      "detail": "Marge 71 % -> 67 % (−4 pts)"
+    },
+    {
+      "regle": "SR013",
+      "perimetre": "Client CLI-008 / SKU A-1006",
+      "lignes": [
+        "JV1-0099",
+        "JV1-0100",
+        "JV1-0101",
+        "JV1-0102",
+        "JV1-0103"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 94.8,
+      "confiance": 85,
+      "analyse": "OK",
+      "detail": "Marge négative sur 5 lignes (coût 4.20)"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-002 / SKU A-1003",
+      "lignes": [
+        "JV1-0033",
+        "JV1-0034",
+        "JV1-0035",
+        "JV1-0036",
+        "JV1-0037",
+        "JV1-0038"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 480.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "6 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-004 / SKU A-1003",
+      "lignes": [
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 680.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "6 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-003 / SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050",
+        "JV1-0051",
+        "JV1-0052",
+        "JV1-0053",
+        "JV1-0054",
+        "JV1-0055",
+        "JV1-0056"
+      ],
+      "nb_lignes": 12,
+      "potentiel": 2176.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "12 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-002 / SKU A-1004",
+      "lignes": [
+        "JV1-0057",
+        "JV1-0058",
+        "JV1-0059",
+        "JV1-0060",
+        "JV1-0061",
+        "JV1-0062",
+        "JV1-0063",
+        "JV1-0064"
+      ],
+      "nb_lignes": 8,
+      "potentiel": 286.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "8 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-007 / SKU A-1004",
+      "lignes": [
+        "JV1-0065",
+        "JV1-0066",
+        "JV1-0067",
+        "JV1-0068",
+        "JV1-0069",
+        "JV1-0070",
+        "JV1-0071",
+        "JV1-0072"
+      ],
+      "nb_lignes": 8,
+      "potentiel": 150.8,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "8 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-005 / SKU A-1004",
+      "lignes": [
+        "JV1-0073",
+        "JV1-0074",
+        "JV1-0075",
+        "JV1-0076",
+        "JV1-0077",
+        "JV1-0078",
+        "JV1-0079",
+        "JV1-0080",
+        "JV1-0081",
+        "JV1-0082"
+      ],
+      "nb_lignes": 10,
+      "potentiel": 1913.6,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "10 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-008 / SKU A-1006",
+      "lignes": [
+        "JV1-0099",
+        "JV1-0100",
+        "JV1-0101",
+        "JV1-0102",
+        "JV1-0103"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 568.8,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "5 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-006 / SKU A-1008",
+      "lignes": [
+        "JV1-0104",
+        "JV1-0105",
+        "JV1-0106",
+        "JV1-0107",
+        "JV1-0108",
+        "JV1-0109",
+        "JV1-0110",
+        "JV1-0111"
+      ],
+      "nb_lignes": 8,
+      "potentiel": 65.25,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "8 lignes en écart de grille"
+    }
+  ],
+  "non_analysables": [],
+  "par_regle": {
+    "SR001": {
+      "nb": 2,
+      "potentiel_max": 2968.8
+    },
+    "SR002": {
+      "nb": 2,
+      "potentiel_max": 4372.2
+    },
+    "SR003": {
+      "nb": 1,
+      "potentiel_max": 2152.8
+    },
+    "SR006": {
+      "nb": 5,
+      "potentiel_max": 5728.75
+    },
+    "SR007": {
+      "nb": 1,
+      "potentiel_max": 1827.58
+    },
+    "SR009": {
+      "nb": 5,
+      "potentiel_max": 5728.75
+    },
+    "SR010": {
+      "nb": 1,
+      "potentiel_max": 94.8
+    },
+    "SR011": {
+      "nb": 1,
+      "potentiel_max": 112.74
+    },
+    "SR012": {
+      "nb": 1,
+      "potentiel_max": 82.5
+    },
+    "SR013": {
+      "nb": 1,
+      "potentiel_max": 94.8
+    },
+    "SR016": {
+      "nb": 8,
+      "potentiel_max": 6320.45
+    }
+  },
+  "confiance_globale": 99,
+  "periode": {
+    "debut": "2025-01-25",
+    "fin": "2026-11-19"
+  }
+}

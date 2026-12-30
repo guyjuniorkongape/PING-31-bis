@@ -1,0 +1,430 @@
+{
+  "fichier": "jeu_4_mediocre.xlsx",
+  "rejet": false,
+  "motifs": [],
+  "dq": 57.4,
+  "lignes": 54,
+  "lignes_valides": 31,
+  "exclusions": [
+    {
+      "ligne": 7,
+      "motif": "Doublon exact ignoré et journalisé (R-ENT-3)"
+    },
+    {
+      "ligne": 8,
+      "motif": "Doublon exact ignoré et journalisé (R-ENT-3)"
+    },
+    {
+      "ligne": 9,
+      "motif": "Doublon exact ignoré et journalisé (R-ENT-3)"
+    },
+    {
+      "ligne": 10,
+      "motif": "Doublon exact ignoré et journalisé (R-ENT-3)"
+    },
+    {
+      "ligne": 6,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 7,
+      "motif": "Doublon exact (R-ENT-3); Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 8,
+      "motif": "Doublon exact (R-ENT-3); Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 9,
+      "motif": "Doublon exact (R-ENT-3); Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 10,
+      "motif": "Doublon exact (R-ENT-3); Quantité nulle; Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 11,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 12,
+      "motif": "SKU hors référentiel (R-PREP-1); Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 13,
+      "motif": "Prix net manquant; Montant manquant; Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 14,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 15,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 16,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 17,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 18,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 19,
+      "motif": "Incohérence qté × prix ≠ montant; Devise non EUR (aucune conversion automatique); Montant négatif sans flag avoir"
+    },
+    {
+      "ligne": 20,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 21,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 22,
+      "motif": "Quantité nulle; Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 23,
+      "motif": "Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 24,
+      "motif": "SKU hors référentiel (R-PREP-1); Devise non EUR (aucune conversion automatique)"
+    },
+    {
+      "ligne": 27,
+      "motif": "Prix net manquant; Montant manquant"
+    },
+    {
+      "ligne": 34,
+      "motif": "Quantité nulle"
+    },
+    {
+      "ligne": 38,
+      "motif": "Prix net manquant; Montant manquant"
+    },
+    {
+      "ligne": 41,
+      "motif": "Incohérence qté × prix ≠ montant; Montant négatif sans flag avoir"
+    }
+  ],
+  "signaux": [
+    {
+      "regle": "SR001",
+      "perimetre": "SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 420.0,
+      "confiance": 70,
+      "analyse": "OK",
+      "detail": "Dispersion : min 88.00 / médiane 100.00 / max 118.00 (CV 30 %)"
+    },
+    {
+      "regle": "SR002",
+      "perimetre": "SKU A-1003 (segment Distribution)",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 1050.0,
+      "confiance": 55,
+      "analyse": "OK",
+      "detail": "Prix moyen Grand compte = 118.00 vs Distribution = 88.00 (écart 34 %)"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-002 / SKU A-1003",
+      "lignes": [
+        "JV1-0033",
+        "JV1-0035",
+        "JV1-0038"
+      ],
+      "nb_lignes": 3,
+      "potentiel": 210.0,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "3 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-004 / SKU A-1003",
+      "lignes": [
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 620.12,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "5 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR006",
+      "perimetre": "Client CLI-003 / SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 1120.14,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "6 lignes hors seuil contractuel"
+    },
+    {
+      "regle": "SR007",
+      "perimetre": "20 lignes sans grille contractuelle",
+      "lignes": [
+        "JV1-0021",
+        "JV1-0022",
+        "JV1-0024",
+        "JV1-0025",
+        "JV1-0026",
+        "JV1-0027",
+        "JV1-0028",
+        "JV1-0029",
+        "JV1-0031",
+        "JV1-0032",
+        "JV1-0033",
+        "JV1-0035",
+        "JV1-0036",
+        "JV1-0038",
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 20,
+      "potentiel": 1097.84,
+      "confiance": 45,
+      "analyse": "OK",
+      "detail": "Remises sans contrat/grille : à régulariser (jamais de piste inventée)"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-002 / SKU A-1003",
+      "lignes": [
+        "JV1-0033",
+        "JV1-0035",
+        "JV1-0038"
+      ],
+      "nb_lignes": 3,
+      "potentiel": 210.0,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 3 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-004 / SKU A-1003",
+      "lignes": [
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 620.12,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 5 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR009",
+      "perimetre": "Client CLI-003 / SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 1120.14,
+      "confiance": 80,
+      "analyse": "OK",
+      "detail": "Dérivée de SR006 : 6 lignes => dérogation récurrente"
+    },
+    {
+      "regle": "SR012",
+      "perimetre": "SKU A-1003",
+      "lignes": [
+        "JV1-0040",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044",
+        "JV1-0045"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 150.0,
+      "confiance": 65,
+      "analyse": "OK",
+      "detail": "Marge 75 % -> 67 % (−8 pts)"
+    },
+    {
+      "regle": "SR014",
+      "perimetre": "Client CLI-001",
+      "lignes": [],
+      "nb_lignes": 0,
+      "potentiel": null,
+      "confiance": 60,
+      "analyse": "Alerte risque (pas de potentiel chiffré)",
+      "detail": "Client CLI-001 = 36 % du CA (risque de concentration)"
+    },
+    {
+      "regle": "SR015",
+      "perimetre": "CA global",
+      "lignes": [
+        "JV1-0021",
+        "JV1-0022",
+        "JV1-0035",
+        "JV1-0036",
+        "JV1-0038",
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0041",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044",
+        "JV1-0045"
+      ],
+      "nb_lignes": 12,
+      "potentiel": null,
+      "confiance": 50,
+      "analyse": "Alerte décroissance (pas de potentiel chiffré)",
+      "detail": "CA 12 m ant. 9940 -> 12 m récent 5311 (−47 %)"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-002 / SKU A-1003",
+      "lignes": [
+        "JV1-0033",
+        "JV1-0035",
+        "JV1-0038"
+      ],
+      "nb_lignes": 3,
+      "potentiel": 210.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "3 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-004 / SKU A-1003",
+      "lignes": [
+        "JV1-0039",
+        "JV1-0040",
+        "JV1-0042",
+        "JV1-0043",
+        "JV1-0044"
+      ],
+      "nb_lignes": 5,
+      "potentiel": 620.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "5 lignes en écart de grille"
+    },
+    {
+      "regle": "SR016",
+      "perimetre": "Client CLI-003 / SKU A-1003",
+      "lignes": [
+        "JV1-0045",
+        "JV1-0046",
+        "JV1-0047",
+        "JV1-0048",
+        "JV1-0049",
+        "JV1-0050"
+      ],
+      "nb_lignes": 6,
+      "potentiel": 1120.0,
+      "confiance": 75,
+      "analyse": "OK",
+      "detail": "6 lignes en écart de grille"
+    }
+  ],
+  "non_analysables": [
+    {
+      "regle": "SR011",
+      "perimetre": "SKU A-1005",
+      "lignes": [],
+      "nb_lignes": 0,
+      "potentiel": null,
+      "confiance": 0,
+      "analyse": "Non analysable — données insuffisantes",
+      "detail": "Coût +8.1 % mais volume insuffisant pour mesurer ΔPV"
+    }
+  ],
+  "par_regle": {
+    "SR001": {
+      "nb": 1,
+      "potentiel_max": 420.0
+    },
+    "SR002": {
+      "nb": 1,
+      "potentiel_max": 1050.0
+    },
+    "SR006": {
+      "nb": 3,
+      "potentiel_max": 1950.26
+    },
+    "SR007": {
+      "nb": 1,
+      "potentiel_max": 1097.84
+    },
+    "SR009": {
+      "nb": 3,
+      "potentiel_max": 1950.26
+    },
+    "SR012": {
+      "nb": 1,
+      "potentiel_max": 150.0
+    },
+    "SR014": {
+      "nb": 1,
+      "potentiel_max": 0.0
+    },
+    "SR015": {
+      "nb": 1,
+      "potentiel_max": 0.0
+    },
+    "SR016": {
+      "nb": 3,
+      "potentiel_max": 1950.0
+    }
+  },
+  "confiance_globale": 85,
+  "periode": {
+    "debut": "2023-09-03",
+    "fin": "2026-11-20"
+  }
+}
