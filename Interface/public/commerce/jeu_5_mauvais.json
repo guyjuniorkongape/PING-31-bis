@@ -1,0 +1,9 @@
+{
+  "fichier": "jeu_5_mauvais.xlsx",
+  "rejet": true,
+  "motifs": [
+    "Colonnes obligatoires absentes : customer_id, unit_price_net (R-ENT-1) — rejet total, aucun enregistrement créé."
+  ],
+  "dq": null,
+  "signaux": []
+}

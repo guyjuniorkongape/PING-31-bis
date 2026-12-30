@@ -1,0 +1,15 @@
+.db-line { display:flex; flex-wrap:wrap; gap:6px 15px; font-size:13px; align-items:center }
+.db-link .db-line { font-size:12px; gap:6px 12px }
+.db-link { color:#28465a; text-decoration:none }
+.db-link:hover { text-decoration:underline }
+.db-badge { display:inline-flex; gap:4px; align-items:center; white-space:nowrap; --dot:#8595a1 }
+.db-badge::before { content:""; width:8px; height:8px; border-radius:50%; background:var(--dot); margin-right:2px }
+.db-up,.db-synced { --dot:#10836b }
+.db-down,.db-failed { --dot:#c13539 }
+.db-conflict,.db-pending { --dot:#db8100 }
+.db-busy { --dot:#2772c7 }
+.db-storage,.db-compact { display:grid; gap:7px; color:#345365; font-size:13px }
+.db-storage { border-left:3px solid #13877f; padding:10px 14px; margin:12px 0; background:#edf6f6 }
+.db-compact .db-line { display:grid; gap:3px; font-size:12px }
+.card > .db-line { margin-bottom:14px }
+@media(max-width:1250px){ .db-link { order:5; width:100% } }

@@ -1,0 +1,22 @@
+:focus-visible {outline:3px solid #11877b;outline-offset:3px}
+.workspace,.shell header,.commerce .table {min-width:0;max-width:100%}
+.shell header div {overflow-wrap:anywhere;min-width:0}
+.commerce .table {overflow:auto}
+.commerce .table table {table-layout:auto;min-width:690px}
+.commerce table th,.commerce table td:first-child,.commerce table button,.commerce .db-badge,.commerce-code {white-space:nowrap;overflow-wrap:normal}
+.commerce .records table {min-width:820px}
+.records td:nth-child(3),.records td:last-child {white-space:nowrap}
+.filename {display:block;width:clamp(140px,16vw,320px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.filename:is(:focus,:hover) {white-space:normal;overflow-wrap:anywhere}
+.commerce .commerce-signal-table table {min-width:930px}
+.commerce .commerce-signal-table td:first-child {white-space:normal;min-width:155px}
+.commerce .commerce-signal-table td:nth-child(2) {min-width:210px}
+.commerce .commerce-signal-table td:nth-child(n+3) {white-space:nowrap}
+.commerce-controls {flex-wrap:wrap}
+.commerce .db-compact {max-width:260px}
+@media(max-width:1050px){.shell header {gap:7px}.workspace {padding:16px}.shell header h1 {font-size:17px}}
+
+
+.commerce dialog.card {margin:auto;max-width:min(520px,90vw);border:1px solid #c8dce2;color:#123249}
+.commerce dialog::backdrop {background:#12324977}
+.commerce dialog button {margin:6px}
